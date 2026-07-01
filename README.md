@@ -82,12 +82,6 @@ The app ensures that voice input is automatically converted into structured task
 
 ---
 
-## 🎬 Demo Video
-
-https://drive.google.com/drive/folders/1bF8v9Zcbvk0ySZt0UrN0QCEsCmsGJmbK?usp=sharing
-
----
-
 ## 📦 Packages Used
 
 - flutter_bloc
@@ -104,10 +98,3 @@ https://drive.google.com/drive/folders/1bF8v9Zcbvk0ySZt0UrN0QCEsCmsGJmbK?usp=sha
 - lottie
 - flutter_launcher_icons
 
----
-
-## ⚙️ Setup & Installation
-
-1. Clone the repository: `https://github.com/flutter-gg-2026/vocado-m_group.git`
-2. Install dependencies: `flutter pub get`
-3. Run the app: `flutter run`
